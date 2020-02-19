@@ -1,0 +1,1 @@
+Currently the Covid-2019 outbreak is slow down in China but far from vanished. This phenomena affects the whole China civilization progress.
