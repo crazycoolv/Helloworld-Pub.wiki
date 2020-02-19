@@ -1,0 +1,1 @@
+HelloWorld is a typical programming symbol, it will open the door for a infinity and amazing world for those who are bored by the real human world and want to live a fresh new life.
